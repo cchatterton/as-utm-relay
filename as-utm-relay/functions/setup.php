@@ -8,7 +8,6 @@ function asur_boot(): void
 {
     add_action('init', 'asur_process_request', 1);
     add_action('wp_enqueue_scripts', 'asur_enqueue_assets');
-    asur_register_github_updater();
 }
 
 function asur_process_request(): void

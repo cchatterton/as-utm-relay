@@ -1,7 +1,7 @@
 # AS UTM Relay
 
 Author: AlphaSys  
-Version: 0.1.0  
+Version: 0.1.1<br>
 Status: MVP
 
 ## Purpose
@@ -53,3 +53,7 @@ as-utm-relay/
 
 - Optional admin diagnostics for the current cookie payload.
 - Optional shortcode or REST endpoint for controlled server-side rendering.
+
+## Controller integration — 0.1.1
+
+Remove independent GitHub update checks and delegate updates to AlphaSys Update Controller. Keep Beta readiness and existing feature settings, package identity and domain restrictions. Previous standalone GitHub update instructions are superseded.
